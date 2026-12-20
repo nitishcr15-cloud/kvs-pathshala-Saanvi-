@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nitish.kvspathshala",
+      "sha256_cert_fingerprints": [
+        "DE:75:09:55:A9:67:16:F5:8E:D2:44:39:D3:55:F8:94:86:D3:65:03:FE:54:F2:65:9A:9F:7A:94:4F:FF:68:DF"
+      ]
+    }
+  }
+]
